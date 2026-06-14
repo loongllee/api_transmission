@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 实验组 AI 大模型 API 中转站
 
 这是按 `AI+大模型+API+中转站构建方案.docx` 搭建的第一阶段最小可用版本，重点覆盖：
@@ -192,3 +193,6 @@ sudo /usr/local/bin/relay-station-healthcheck
 - SiliconFlow
 
 管理员进入“管理 / 添加供应商 Key”，选择供应商模板后会自动填充供应商、Base URL 和支持模型。保存 Key 后，同等级请求会优先走已配置 Key 的真实模型；没有真实 Key 时仍可用内置 mock 模型验证链路。
+=======
+# api_transmission
+>>>>>>> 56d0fcd68648596bbb4e56118c615d59aa83f782
