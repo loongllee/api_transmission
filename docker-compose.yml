@@ -1,0 +1,11 @@
+services:
+  relay-station:
+    build: .
+    container_name: ai-api-relay-station
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

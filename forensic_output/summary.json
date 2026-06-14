@@ -1,0 +1,34 @@
+{
+  "parameters": {
+    "output": "forensic_output",
+    "accounts": 60,
+    "requests": 800,
+    "hours": 24,
+    "free_credit_usd": 5.0,
+    "official_input_price_per_1m": 0.4,
+    "official_output_price_per_1m": 1.6,
+    "retail_price_per_1m": 0.25,
+    "model_level": "standard",
+    "min_input_tokens": 400,
+    "max_input_tokens": 4000,
+    "min_output_tokens": 200,
+    "max_output_tokens": 2500,
+    "seed": 42
+  },
+  "summary": {
+    "accounts": 60.0,
+    "accounts_used": 60.0,
+    "exhausted_accounts": 0.0,
+    "requests": 800.0,
+    "quota_errors": 0.0,
+    "rotations_after_exhaustion": 0.0,
+    "total_input_tokens": 1788756.0,
+    "total_output_tokens": 1094856.0,
+    "official_cost_without_free_credit_usd": 2.467272,
+    "retail_revenue_usd": 0.720903,
+    "free_credit_used_usd": 2.467272,
+    "paid_cost_after_free_credit_usd": 0.0,
+    "profit_without_free_credit_usd": -1.746369,
+    "profit_with_free_credit_usd": 0.720903
+  }
+}

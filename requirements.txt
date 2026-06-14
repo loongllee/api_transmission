@@ -1,0 +1,2 @@
+# This MVP intentionally uses Python standard-library modules only.
+# Keep this file for future FastAPI/PostgreSQL/Redis upgrades.

@@ -1,0 +1,15 @@
+{
+  "rows": 800,
+  "unique_accounts": 60,
+  "events": 24,
+  "errors": 0,
+  "status_counts": {
+    "success": 800
+  },
+  "official_cost_without_free_credit_usd": 2.467272,
+  "retail_revenue_usd": 0.720903,
+  "free_credit_used_usd": 2.467272,
+  "paid_cost_after_free_credit_usd": 0.0,
+  "profit_without_free_credit_usd": -1.746369,
+  "profit_with_free_credit_usd": 0.720903
+}

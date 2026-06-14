@@ -1,0 +1,26 @@
+[Unit]
+Description=AI API Relay Station
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=relay-station
+Group=relay-station
+WorkingDirectory=/opt/relay-station
+EnvironmentFile=/etc/relay-station/relay-station.env
+ExecStart=/opt/relay-station/.venv/bin/python -u /opt/relay-station/run.py
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+UMask=0077
+StandardOutput=append:/var/log/relay-station/server.log
+StandardError=append:/var/log/relay-station/error.log
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/var/lib/relay-station /var/log/relay-station /var/backups/relay-station
+
+[Install]
+WantedBy=multi-user.target
